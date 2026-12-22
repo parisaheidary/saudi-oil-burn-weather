@@ -1,0 +1,25 @@
+# Ignore everything, then allow only the files that belong in the public repo.
+/*
+!/.gitignore
+!/README.md
+!/environment.yml
+!/src/
+!/scripts/
+!/figures/
+!/data/
+/data/*
+!/data/processed/
+/data/processed/*
+!/data/processed/cdd_monthly.csv
+/src/*
+!/src/gulfgrid.py
+/scripts/*
+!/scripts/*.py
+# early download route that was not used in the end
+/scripts/00_check_setup.py
+/scripts/01_test_cds.py
+/scripts/02_download_era5_t2m.py
+/scripts/era5_jobs.py
+/figures/*
+!/figures/*.png
+.DS_Store
